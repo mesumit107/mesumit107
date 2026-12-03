@@ -21,8 +21,11 @@ QuickBlox SDK, Razorpay, PayU.
 * **Tooling:** Android Studio, Jira, ADB, Logcat, Postman, Gradle Android Studio Profiler, Firebase Crashlytics, Git, CI/CD.
 
 #### 🚀 Featured Work
-* **[Project / Library Name](link)** — One-line description of the problem it solves and the tech behind it.
-* **[Architecture Demo](link)** — Offline-first sample showcasing Clean Architecture + StateFlow.
+* **[Repcard](https://play.google.com/store/apps/details?id=com.rocket.repcard&hl=en_IN)** — Built UI and core features for the RepCard sales operating system, including live sales competitions, head-to-head challenges and real-time leaderboards.
+* **[TopMedz](link)** — Healthcare platform with User and Doctor apps for appointments, clinic visits, and chat, audio and video
+calls.
+* **[Ignitepad](link)** — EdTech platform with User and Tutor modules for live online classes and a Razorpay subscription system.
+* **[ISC Online](link)** — Online course platform for coding, Python, Excel and web development with a PayU subscription system
 
 #### ✍️ Writing & Links
 * Connect me here: [LinkedIn](https://linkedin.com/in/sumit-kumar-b200341a2)
