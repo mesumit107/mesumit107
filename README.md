@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**mesumit107/mesumit107** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior [Your Role] focused on building scalable, high-performance apps with **[Core Stack]**.  
+Currently exploring **[Secondary Interest, e.g., Applied Gen AI / Automotive HMI]**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🔧 Core Stack
+* **Languages:** Kotlin, Java, Python
+* **Frameworks & UI:** Jetpack Compose, Android SDK, Coroutines & Flow
+* **Architecture & Data:** MVVM, Clean Architecture, Room, Retrofit
+* **Tooling:** Android Studio Profiler, Firebase Crashlytics, Git, CI/CD
+
+#### 🚀 Featured Work
+* **[Project / Library Name](link)** — One-line description of the problem it solves and the tech behind it.
+* **[Architecture Demo](link)** — Offline-first sample showcasing Clean Architecture + StateFlow.
+
+#### ✍️ Writing & Links
+* [LinkedIn](link) — Regular deep-dives on mobile internals, concurrency, and architecture.
+* [Email](mailto:you@example.com)
